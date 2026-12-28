@@ -8,7 +8,9 @@
 
 ## Card sort (อย่างน้อย 3 คน / at least 3 people)
 
-| Card | P1 group | P2 group | P3 group |
+ใช้รหัส C1, C2, C3 เพราะ P1, P2, P3 คือผู้ให้สัมภาษณ์ / Use C1, C2, C3. P codes are interview participants.
+
+| Card | C1 group | C2 group | C3 group |
 |---|---|---|---|
 | | | | |
 
@@ -24,7 +26,7 @@
 
 | Task | Tester | เลือกอะไรก่อน / First choice | เจอไหม / Found it? | Comment |
 |---|---|---|---|---|
-| 1 | | | Yes / No | |
+| 1 | R1 | | Yes / No | |
 
 ## Sitemap หลังแก้ / After the test
 

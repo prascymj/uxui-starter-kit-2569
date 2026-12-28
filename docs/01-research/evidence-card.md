@@ -3,7 +3,7 @@
 ทีมเขียนจากการสัมภาษณ์และสังเกตจริง AI จัดรูปแบบได้แต่ห้ามเพิ่มคำพูด ตัวเลข หรือรหัสที่ไม่มีในบันทึก
 Written from real interviews and observation. The AI may format it but never adds anything.
 
-รหัส / Codes: `P` = ผู้ให้ข้อมูล / participant, `O` = การสังเกต / observation, `D` = เอกสาร / document, `A` = ผลตรวจระบบเดิม / audit of an existing system, `T` = ผลทดสอบ / test
+รหัส / Codes: `P` = ผู้ให้ข้อมูล / participant, `O` = การสังเกต / observation, `D` = เอกสาร / document, `A` = ผลตรวจระบบเดิม / audit of an existing system, `C` = card sort, `R` = tree test, `T` = ผลทดสอบ / usability test
 
 ## ข้อค้นพบหลัก / Key insight
 
