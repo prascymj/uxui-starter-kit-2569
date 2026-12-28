@@ -11,7 +11,8 @@ description: >
 
 ## Steps
 
-1. Read the version's `notes.md`, the screen spec, `evidence-card.md` and the journey steps the screen serves.
+1. If `01-prototypes/` has no directions (and the team gives no Figma link or images), stop and suggest
+   `/build-prototype`. Read the version's `notes.md` if there is one, the screen spec, `evidence-card.md` and the journey steps the screen serves.
 2. **Empty scoring table** in chat: rows = the screen spec's "must show" items, evidence
    codes, pain points and High FRs for this screen; columns = directions. The team scores 0 to 2 per cell. Never pre-fill scores. If asked
    for your view, give it separately, labelled as the AI's opinion.

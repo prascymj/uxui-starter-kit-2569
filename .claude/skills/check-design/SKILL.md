@@ -20,7 +20,8 @@ As in starter kit v1, no skill creates `DESIGN.md`: the visual identity is the t
 2. **If the team is stuck on one item and asks for help**, offer at least 3 contrasting options
    for that item only, each tied to an evidence code, each with one trade-off. Do not write any
    choice into the file until the team picks.
-3. **Build the CSS** only when every token row has a value and a reason: write the `:root` block,
+3. **Build the CSS** only when every token row has a value and a reason: write the `:root` block
+   (font stacks: the team's font, then the generic `sans-serif` or `serif` only as a loading fallback),
    compute contrast for every text and background pair and fill the column. Any text pair under
    4.5:1: flag it and propose the nearest passing value of the same hue; the team decides.
    Check that both fonts are known to include Thai (the list in `DESIGN.md`); if unsure, ask the team to test.
