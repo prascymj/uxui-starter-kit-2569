@@ -4,7 +4,7 @@ description: >
   Turn a raw need (from the POV, a meeting, a stakeholder document) into numbered FR/NFR in
   docs/02-requirements/01-spec/, each linked to evidence, and update backlog.md. Adapted from
   starter kit v1. Use when the user types /capture-requirement or says "write a requirement",
-  "add a feature", "update the backlog", "เขียน requirement", "เพิ่มความต้องการ".
+  "add a feature", "update the backlog".
 ---
 
 # Capture requirement
@@ -18,13 +18,13 @@ description: >
    one evidence code. If a raw need has no evidence, ask: add evidence, mark it
    `[NO EVIDENCE: assumption]` at Low priority, or drop it. Never invent a code.
 3. **New file or existing file.** If the need extends an existing spec, ask with 3 options
-   (append to that file (แนะนำ when same topic), new file linked by `[[wikilink]]`, replace and
+   (append to that file (Recommended when same topic), new file linked by `[[wikilink]]`, replace and
    archive the old file to `00-archived/`).
 4. **Clarify.** For every unclear point (scope, priority, which users), ask one question with at
-   least 3 options, the recommended one first with "(แนะนำ)". Do not guess.
+   least 3 options, the recommended one first with "(Recommended)". Do not guess.
 5. **Write the spec** `01-spec/{YYYYMMDD}-{NN}-{slug}.md` following `01-spec/_template.md`: intro, scope, FR table
    (ID | requirement | detail | priority | evidence), NFR table if needed
-   (ID | area | requirement | evidence). Priority: สูง (MVP) / กลาง / ต่ำ.
+   (ID | area | requirement | evidence). Priority: High (MVP) / Medium / Low.
    UX requirements describe what the user must be able to do or see, not the visual style.
 6. **Update `backlog.md`**: add or edit only the affected rows, in the right priority table,
    status `Backlog`.

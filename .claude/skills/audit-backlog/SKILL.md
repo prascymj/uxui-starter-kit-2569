@@ -3,7 +3,7 @@ name: audit-backlog
 description: >
   Report-only check that backlog.md matches every file in docs/02-requirements/01-spec/ and that
   every US/FR/NFR cites real evidence codes. Use when the user types /audit-backlog or says
-  "check the backlog", "ตรวจ backlog".
+  "check the backlog".
 ---
 
 # Audit backlog (report only)

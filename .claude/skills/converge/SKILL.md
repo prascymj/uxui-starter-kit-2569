@@ -4,7 +4,7 @@ description: >
   Help the team compare the directions against the evidence, record the choice in the decision
   log, and build a side-by-side phone-frame comparison page. The team scores and decides. Use
   when the user types /converge or says "compare the directions", "which one", "update the
-  decision log", "เทียบแนวทาง", "เลือกแบบ".
+  decision log".
 ---
 
 # Converge: compare against evidence, team decides

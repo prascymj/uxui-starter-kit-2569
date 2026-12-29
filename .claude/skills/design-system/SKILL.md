@@ -4,7 +4,7 @@ description: >
   After a direction is chosen, extract the components it actually uses into DESIGN.md section 4
   (purpose, tokens, states, measured contrast, snippet, do and don't, reason) and build a
   specimen page. Never invents components ahead of screens. Use when the user types
-  /design-system or says "document our components", "build the design system", "ทำ design system".
+  /design-system or says "document our components", "build the design system".
 ---
 
 # Design system: extract, do not invent

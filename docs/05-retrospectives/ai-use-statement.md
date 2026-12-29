@@ -1,11 +1,10 @@
-# การใช้ AI / AI-use statement
+# AI-use statement
 
-ใส่ในภาคผนวกของรายงานฉบับสุดท้าย ใช้ AI ได้ แต่ห้ามปิดบัง
 Copy into the Appendix of the final report. Using AI is allowed; hiding it is not.
 
-- เครื่องมือ / Tools:
-- ใช้ในขั้นใด ทำอะไร / Stages and what for:
-- สิ่งที่ AI สร้างแล้วเราเก็บ แก้ หรือทิ้ง (อ้างแถว decision log) / Kept, changed, rejected (decision log rows):
-- สิ่งที่ทำเองโดยไม่ใช้ AI / Done without AI:
-- log ฉบับเต็ม / Full log: `docs/06-log/`
-- งานของสมาชิกแต่ละคน / Each member's contribution:
+- Tools:
+- Stages and what for:
+- What the AI made that we kept, changed, or rejected (cite decision log rows):
+- Done without AI:
+- Full log: `docs/06-log/`
+- Each member's contribution:

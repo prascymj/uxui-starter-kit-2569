@@ -5,7 +5,7 @@ description: >
   journey steps, FRs covered, what the screen must show in priority order with evidence, actions,
   states, what is left out, and the acceptance criteria to check. Never sets the visual style.
   The team edits and approves it before /build-prototype. Use when the user types /screen-spec or
-  says "write the spec for the X screen", "screen brief", "เขียน spec หน้าจอ".
+  says "write the spec for the X screen", "screen brief".
 ---
 
 # Screen spec (one screen, team approves)

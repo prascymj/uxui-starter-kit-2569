@@ -1,32 +1,29 @@
-# วิธีใช้ UX/UI Starter Kit / How to use the kit
+# How to use the UX/UI Starter Kit
 
-อ่านครั้งเดียวก่อนเริ่ม ทุกขั้นบอกว่า AI ช่วยอะไร และทีมต้องตัดสินใจอะไร
 Read once before you start. Each step says what the AI does and what the team decides.
 
 ---
 
-## หลักคิด: ทำไมงาน AI ดูเหมือนกัน / Why AI output looks alike
+## Why AI output looks alike
 
-ทุกจุดที่ทีมไม่ได้ตัดสินใจ AI จะเติมด้วยคำตอบที่พบบ่อยที่สุด ทุกทีมที่เว้นช่องเดียวกันจึงได้คำตอบเดียวกัน วิธีแก้คือไม่เหลือช่องว่างในสิ่งที่ทำให้งานเป็นของทีม
-Wherever you do not decide, the AI fills in the most common answer. Leave no gaps in what makes
-the design yours.
+Wherever you do not decide, the AI fills in the most common answer. Every team that leaves the same
+gap gets the same answer. Leave no gaps in what makes the design yours.
 
-| สิ่งที่ทำให้งานเป็นของทีม / What makes it yours | ใครทำ / Who | อยู่ที่ไหน / Where |
+| What makes it yours | Who | Where |
 |---|---|---|
-| สิ่งที่ผู้ใช้พูดและทำ / What users said and did | ทีม / team | `01-research/evidence-card.md` |
-| ข้อความบนหน้าจอ / Words on the screen | ทีม / team | `03-design/content/` |
-| โทน สี ฟอนต์ เอกลักษณ์ / Tone, look, signature | ทีม / team | `03-design/DESIGN.md` |
-| แบบไหนถูก และเพราะอะไร / Which option and why | ทีม / team | `03-design/decision-log.md` |
-| ทางเลือก layout, โค้ด, การตรวจ / Options, code, checks | AI | `01-prototypes/`, รายงาน / reports |
+| What users said and did | team | `01-research/evidence-card.md` |
+| Words on the screen | team | `03-design/content/` |
+| Tone, colors, fonts, signature element | team | `03-design/DESIGN.md` |
+| Which option is right, and why | team | `03-design/decision-log.md` |
+| Layout options, code, checks | AI | `01-prototypes/`, reports |
 
 ---
 
-## สัปดาห์ไหนใช้อะไร / What to use in each week
+## What to use in each week
 
-คู่มือแลบ (อาจารย์แจกแยก) เป็นหลัก kit เป็นตัวช่วย ถ้าคำสั่งใช้ไม่ได้ ให้กรอกไฟล์เองหรือทำใน Figma ไม่เสียคะแนน
-The lab guide (given separately) comes first. If a command does not work, fill in the file yourself or use Figma. You do not lose points.
+The lab guide (given separately) comes first. The kit is a helper. If a command does not work, fill in the file yourself or use Figma. You do not lose points.
 
-| Week | ทีมทำเอง / The team does | ไฟล์ / File | AI ช่วยได้หลังจากนั้น / AI may help after that |
+| Week | The team does | File | AI may help after that |
 |---|---|---|---|
 | 1 | Team, topic, heuristic evaluation | `README.md`, `01-research/heuristic-evaluation.md` | (none) |
 | 2 | Interview guide, consent, interviews | `01-research/interview-log.md`, `notes/P1.md` | Find leading questions |
@@ -41,116 +38,96 @@ The lab guide (given separately) comes first. If a command does not work, fill i
 | 12 to 14 | Test plan, 5 real testers, findings | `04-testing/test-plan.md`, `02-test-result/` | `/sync-test-plan` |
 | 15 | Contribution file, AI-use statement | `05-retrospectives/` | (none for the reflection) |
 
-`/capture-requirement`, `/sync-feature-journey` และ backlog ใช้หรือไม่ก็ได้ วิชานี้ใช้ user story รหัส US เป็นหลัก
 `/capture-requirement`, `/sync-feature-journey`, and the backlog are optional. This course uses user stories (US codes).
 
 ---
 
 ## 1. Empathize: `/capture-evidence`, `/define-pov`
 
-สัมภาษณ์และสังเกตผู้ใช้จริงก่อนเปิด AI เพื่อทำหน้าจอ บันทึกใน `interview-log.md` และ `notes/P1.md` ...
-Interview and observe real people first. Then:
+Interview and observe real people before you ask the AI for screens. Write in `interview-log.md` and in `notes/P1.md`, `notes/P2.md`, and so on. Then:
 
 ```
 /capture-evidence
 ```
 
-ทีมเขียนการ์ดเองก่อน แล้ว AI ตรวจกับบันทึก เติมคำพูดตรงพร้อมรหัส ตัวเลขที่นับได้ และข้อค้นพบ 2 ถึง 3 ข้อให้ทีมเลือก ถ้าไม่มีบันทึก skill จะหยุด ไม่สร้างผู้ใช้สมมติ
-You write the cards first. The AI checks them against the notes and adds exact quotes with codes, counts, 2 or 3 candidate insights for you to choose. No notes, no card.
+You write the cards first. The AI checks them against the notes and adds exact quotes with codes, counts, and 2 or 3 candidate insights for you to choose from. If there are no notes, the skill stops. It does not invent users.
 
-ทีมเขียน POV เอง แล้ว `/define-pov` จะตรวจว่าอ้างหลักฐานครบไหม และเสนอ HMW
-Write your POV, then `/define-pov` checks it and suggests HMW wordings.
+Write your POV yourself. Then `/define-pov` checks that it cites evidence and suggests HMW wordings.
 
 ## 2. Define: `/capture-requirement`, `/audit-backlog`, `/sync-feature-journey`
 
 ```
-/capture-requirement นักศึกษาต้องเห็นที่นั่งว่างใกล้ตัวโดยไม่ต้องเดินหา (P2, P4)
+/capture-requirement Students need to see free seats near them without walking around (P2, P4)
 ```
 
-ได้ FR/NFR ที่มีรหัส ระดับความสำคัญ และรหัสหลักฐาน ข้อไหนไม่มีหลักฐาน AI จะถาม ไม่แต่งให้
-Numbered requirements with priority and evidence. No evidence, it asks.
+You get FR/NFR items with an ID, a priority, and evidence codes. If an item has no evidence, the AI asks. It does not invent any.
 
 ```
 /sync-feature-journey
 ```
 
-ได้ feature list แบบ MoSCoW และ user journey พร้อมแผนภาพ Mermaid ช่อง "คิดหรือรู้สึก" และ "จุดติดขัด" มาจากหลักฐานเท่านั้น ถ้าไม่มีจะเขียนว่า `[NEEDS INTERVIEW]`
-A MoSCoW feature list and Mermaid journeys. Feelings and pain points come only from evidence.
+You get a MoSCoW feature list and user journeys with Mermaid diagrams. "Thinking or feeling" and "Pain point" come only from evidence. If there is none, the cell says `[NEEDS INTERVIEW]`.
 
-## 3. Frame: ทีมเขียน DESIGN.md แล้ว `/check-design`
+## 3. Frame: the team writes DESIGN.md, then `/check-design`
 
-ขั้นนี้กำหนดว่างานจะเป็นของทีมแค่ไหน ทำด้วยกันทั้งทีม
-This step decides how distinctive your work will be. Do it together.
+This step decides how distinctive your work will be. Do it with the whole team.
 
-- **content/**: ข้อความจริงทุกหน้าจอทุกสถานะ ในภาษาของผู้ใช้ / real text for every screen and state
-- **DESIGN.md ส่วนที่ 1**: โทน 3 คำพร้อมเหตุผล, คำที่ไม่พูด, mood board ที่ถ่ายเอง, องค์ประกอบเอกลักษณ์ / identity
-- **DESIGN.md ส่วนที่ 2**: ทุก token มีค่าและเหตุผล / every token with a value and a reason
-- **DESIGN.md ส่วนที่ 3**: แพลตฟอร์ม, WCAG 2.2 AA, 4 สถานะ, ข้อจำกัดจากการศึกษา / constraints
+- **content/**: real text for every screen and every state, in the language of your users
+- **DESIGN.md section 1**: three tone words with reasons, words you never say, a mood board from your own photos, a signature element
+- **DESIGN.md section 2**: every token with a value and a reason
+- **DESIGN.md section 3**: platform, WCAG 2.2 AA, 4 states, limits from your research
 
 ```
 /check-design
 ```
 
-รายงานส่วนที่ขาด คำนวณ contrast เขียน CSS ถ้าติดเรื่องไหน AI เสนอ 3 ทางเลือกให้ทีมเลือก
-Reports gaps, computes contrast, writes the CSS. Stuck? It offers three options; you pick.
+It reports gaps, computes contrast, and writes the CSS. If you are stuck, the AI offers three options and you pick.
 
-**แล้ว sketch ด้วยมือ** (Crazy-8s) ถ่ายรูปเก็บใน `03-design/sketches/` ก่อนสั่ง AI ทำหน้าจอแรก
-**Then sketch by hand** before the first AI screen.
+**Then sketch by hand** (Crazy 8s). Keep photos in `03-design/sketches/` before you ask the AI for the first screen.
 
 ## 4. Prototype: `/screen-spec`, `/build-prototype`, `/converge`, `/audit-prototype`
 
 ```
-/screen-spec หน้าค้นหาที่นั่ง
+/screen-spec seat search screen
 ```
 
-ได้ spec หน้าจอ 1 หน้า: ผู้ใช้และเป้าหมาย ขั้นใน journey FR ที่ครอบคลุม **สิ่งที่ต้องแสดงเรียงตามความสำคัญพร้อมหลักฐาน** การกระทำ สถานะ และสิ่งที่ไม่อยู่ในหน้าจอนี้ ไม่มีเรื่องหน้าตา ทีมแก้แล้วเปลี่ยนเป็น `Status: approved` ก่อน AI ถึงจะสร้างหน้าจอได้
-A one-page screen spec: what the screen must show, in priority order, with evidence; no visual
-style. The team edits it and sets `Status: approved`; only then can the AI build screens.
+You get a one-page screen spec: the user and goal, the journey steps, the FRs covered, **what the screen must show, in priority order, with evidence**, the actions, the states, and what is not on this screen. It says nothing about visual style. The team edits it and sets `Status: approved`. Only then can the AI build screens.
 
 ```
-/build-prototype หน้าค้นหาที่นั่ง
+/build-prototype seat search screen
 ```
 
-AI ถามว่า 3 แนวทางควรต่างกันอย่างไร ต้องต่างกันที่คำถามเชิงออกแบบ (อะไรมาก่อน ความหนาแน่น การนำทาง) และอย่างน้อย 1 แนวทางต้องลองหน้าตาที่ต่างออกไปด้วย สีต่างกันอย่างเดียวไม่นับ
-The AI asks how A, B, C should differ: real design questions, and at least one direction also
-tries a different look. Colour alone is not a direction.
+The AI asks how the three directions should differ. They must differ in a real design question (what comes first, density, navigation), and at least one direction must also try a different look. A different color alone is not a direction.
 
-ได้ไฟล์ A, B, C มีสถานะปกติและสถานะอื่นที่มีข้อความแล้ว (แลบ 9 ขอ 2 สถานะ ฉบับสุดท้ายครบ 4) ผลการวัดจริง (contrast, ขนาดปุ่ม, ตำแหน่งคำตอบ) และ `notes.md` ที่บอกว่า AI ตัดสินใจเองตรงไหน
-You get A, B, C with the normal state and the other states you wrote text for (2 in Lab 9, all 4 in the final version), real measurements, and the decisions the AI made itself.
+You get files A, B, and C with the normal state and the other states you wrote text for (2 states in Lab 9, all 4 in the final version), real measurements (contrast, button size, position of the answer), and `notes.md`, which lists the decisions the AI made itself.
 
 ```
 /converge
 ```
 
-ทีมให้คะแนนเทียบหลักฐาน 0 ถึง 2 แล้วเลือก AI ร่างแถว decision log และทำหน้าเทียบกรอบมือถือ `compare.html` ถ้าเสมอกัน ให้หาหลักฐานเพิ่ม ไม่ใช่เลือกตามความชอบ
-You score against evidence and choose. A tie means more evidence, not taste.
+You score each direction against the evidence from 0 to 2, then choose. The AI drafts the decision log row and makes `compare.html`, a page that shows the directions side by side in phone frames. A tie means you need more evidence, not a vote on taste.
 
-แก้ด้วยมือ แล้ว `/audit-prototype` (รายงานอย่างเดียว ใช้กับหน้าจอระบบเดิมได้ด้วย)
-Edit by hand, then `/audit-prototype` (report only; works on an existing system's screen too).
+Edit by hand, then run `/audit-prototype`. It only reports, and it also works on a screen of an existing system.
 
 ## 5. System: `/design-system`
 
-หลังเลือกแนวทางแล้วเท่านั้น AI สกัด component ที่ใช้จริงลงใน `DESIGN.md` ส่วนที่ 4 พร้อมสถานะ contrast ที่วัดได้ และเหตุผล แล้วทำหน้า `design-system.html` ไว้ส่งงานและนำไปทำ component ใน Figma ต่อได้
-Only after a direction is chosen. Components that exist on real screens, with states, measured
-contrast and reasons, plus a specimen page.
+Use this only after a direction is chosen. The AI extracts the components you really use into `DESIGN.md` section 4, with states, measured contrast, and reasons. It also makes `design-system.html`, which you can hand in and use to build the components in Figma.
 
 ## 6. Test: `/sync-test-plan`
 
-ได้ acceptance criteria แบบ Given-When-Then ที่วัดได้ แผนทดสอบ และ test case แล้วทดสอบกับผู้ใช้จริง ใส่บันทึกใน `04-testing/02-test-result/` แล้วรันอีกครั้งเพื่อสรุปผล AI ไม่จำลองผู้ใช้
-Measurable Given-When-Then criteria, a test plan and cases. Test with real users; the AI never
-simulates them.
+You get measurable Given-When-Then acceptance criteria, a test plan, and test cases. Test with real users, put your notes in `04-testing/02-test-result/`, and run the skill again to summarize the results. The AI never simulates users.
 
-## 7. ส่งงาน / Submit
+## 7. Submit
 
-- decision log (จำนวนขั้นต่ำตามที่อาจารย์กำหนด / minimum set by the instructor)
+- The decision log (the instructor sets the minimum number of rows)
 - `05-retrospectives/ai-use-statement.md`
-- `06-log/` เป็นบันทึกการใช้ AI / as your AI log
+- `06-log/`, as your AI log
 
 ---
 
-## ประหยัด token / Keeping token cost low
+## Keeping token cost low
 
-- สั่งงานให้ครบในข้อความเดียว / Give the whole request in one message.
-- ทีละหน้าจอ / One screen per run.
-- ตรวจทีละหน้าจอ ไม่สั่งตรวจทั้งโปรเจกต์ / Audit one screen at a time.
-- เริ่ม session ใหม่ทุกขั้น ไฟล์คือความจำ ไม่ใช่แชต / New session per step; the files are the memory.
+- Give the whole request in one message.
+- Work on one screen per run.
+- Audit one screen at a time, not the whole project.
+- Start a new session for each step. The files are the memory, not the chat.

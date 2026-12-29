@@ -1,9 +1,8 @@
-# เนื้อหาจริง / Real content
+# Real content
 
-ใส่ข้อความและข้อมูลที่หน้าจอจะแสดง หนึ่งไฟล์ต่อหนึ่งหน้าจอ เช่น `home.md`, `booking-form.md`
-Put the text and data your screens show here, one file per screen.
+Put the text and data your screens show here, one file per screen, for example `home.md` or `booking-form.md`.
 
-- ทีมเขียนเอง ในภาษาที่ผู้ใช้ใช้จริง AI ตรวจคำผิดหรือย่อได้ แต่ไม่เขียนใหม่ / Write it yourselves; the AI may proofread or shorten, never write new copy.
-- ใช้รูปแบบข้อมูลจริง เช่น ชื่อสถานที่ในมหาวิทยาลัย ราคาสมจริง รูปแบบเวลา 13:30 น. / Use real data shapes.
-- ใส่ข้อความของทุกสถานะ: ว่าง กำลังโหลด ผิดพลาด (บอกว่าเกิดอะไรและต้องทำอะไร) สำเร็จ / Text for every state.
-- ห้ามข้อมูลส่วนบุคคลจริง ถ้าใช้ค่าสมมติ ให้เขียน `ข้อมูลสมมติ / fictional values` ไว้บนสุดของไฟล์ / No real personal data; mark fictional values.
+- Write it yourselves, in the language your users really use. The AI may proofread or shorten, never write new copy.
+- Use real data shapes: place names on campus, realistic prices, times such as 13:30.
+- Write the text for every state: empty, loading, error (what happened and what to do), success.
+- No real personal data. If you use made-up values, write `fictional values` at the top of the file.

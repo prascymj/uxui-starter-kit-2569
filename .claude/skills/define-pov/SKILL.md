@@ -3,7 +3,7 @@ name: define-pov
 description: >
   Check the team's POV statement against the evidence card and suggest How-Might-We wordings in
   docs/01-research/pov.md. Never writes the POV for the team. Use when the user types /define-pov
-  or says "define the problem", "write HMW", "point of view", "ตั้งโจทย์", "เขียน POV".
+  or says "define the problem", "write HMW", "point of view".
 ---
 
 # Define: POV and HMW

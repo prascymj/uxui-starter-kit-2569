@@ -4,7 +4,7 @@ description: >
   Build or update docs/03-design/feature-list.md (features with MoSCoW) and user-journey.md
   (journeys with Mermaid diagrams, pain points and evidence) from backlog.md. Adapted from
   starter kit v1. Use when the user types /sync-feature-journey or says "make the feature list",
-  "map the user journey", "ทำ user journey", "ทำ feature list".
+  "map the user journey".
 ---
 
 # Sync feature list and user journeys
@@ -14,7 +14,7 @@ description: >
 1. Read `user-stories.md`, and `backlog.md` with the spec rows it links to if it has any. Read `evidence-card.md` and `pov.md`.
 2. **Feature list.** Group FR/NFR into features that mean something to users. Summary table first
    (# | feature | one line | MoSCoW | IDs | users | evidence), then one heading per feature.
-   MoSCoW from priority: สูง = Must have, กลาง = Should have, ต่ำ = Could have (stories already state it); a feature takes
+   MoSCoW from priority: High = Must have, Medium = Should have, Low = Could have (stories already state it); a feature takes
    the highest priority among its IDs. Never set Won't have without asking.
    If unsure where an ID belongs, ask with 3 options, recommended first.
 3. **Journeys.** One journey per role or situation. Each has a `flowchart TD` Mermaid block

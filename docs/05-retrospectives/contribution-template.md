@@ -1,6 +1,5 @@
 # Contribution
 
-คัดลอกเป็น `contribution-<student-id>.md` คนละ 1 ไฟล์ ปิดรับวันอาทิตย์ที่ 25 เมษายน 2570 เวลา 23:59 น.
 Copy to `contribution-<student-id>.md`, one file per member. Due Sun 25 Apr 2027, 23:59.
 
 - Name and student ID:

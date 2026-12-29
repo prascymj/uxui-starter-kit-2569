@@ -4,8 +4,7 @@ description: >
   Report-only audit of ONE screen (HTML file, URL or screenshot): coverage of its FRs and
   acceptance criteria, generic patterns, invented content, token violations and measured
   accessibility. Works on an existing system's screen too (to audit a "before"). Use when the
-  user types /audit-prototype or says "audit this screen", "does this look AI-generated",
-  "ตรวจหน้าจอ", "ตรวจ prototype".
+  user types /audit-prototype or says "audit this screen", "does this look AI-generated".
 ---
 
 # Audit prototype (report only)

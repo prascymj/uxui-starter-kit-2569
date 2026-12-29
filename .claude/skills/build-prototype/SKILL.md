@@ -4,8 +4,7 @@ description: >
   Build THREE deliberately different directions (A, B, C) for ONE screen as self-contained HTML
   in docs/03-design/01-prototypes/, using only DESIGN.md tokens and the team's content, with a
   normal state and at least one other state. At least one direction must also vary the look. Adapted from starter kit v1. Use
-  when the user types /build-prototype or says "prototype the X screen", "give us options",
-  "ทำ prototype", "ทำ mockup".
+  when the user types /build-prototype or says "prototype the X screen", "give us options".
 ---
 
 # Build prototype: three directions for one screen
@@ -28,7 +27,7 @@ If `sketches/` is empty, remind the team, but continue.
    "must show" items, actions, states and "not on this screen" are binding for every direction. The
    order may change only when order is the agreed axis; item 1 must still be visible without scrolling.
 2. **Version folder.** If no prototype exists, create `{YYYYMMDD}-01-v1/`. If versions exist, ask
-   with 3 options: new version, edit the latest (แนะนำ for small changes), edit another.
+   with 3 options: new version, edit the latest (Recommended for small changes), edit another.
 3. **Agree three axes** that answer real design questions from the journey's or evidence card's pain points
    (information order, density, navigation model, what comes first). Different colours alone are
    not different directions. **At least one direction must also vary the visual identity**: for

@@ -1,7 +1,6 @@
-# รายการฟีเจอร์ / Feature list
+# Feature list
 
-สร้างโดย `/sync-feature-journey` จาก backlog ระดับ MoSCoW: สูง = Must have, กลาง = Should have, ต่ำ = Could have
-Built by `/sync-feature-journey` from the backlog.
+Built by `/sync-feature-journey` from the user stories and the backlog. MoSCoW: High = Must have, Medium = Should have, Low = Could have.
 
-| # | ฟีเจอร์ / Feature | คำอธิบายสั้น / One line | MoSCoW | รหัส / IDs | ผู้ใช้ / Users | หลักฐาน / Evidence |
+| # | Feature | One line | MoSCoW | IDs | Users | Evidence |
 |---|---|---|---|---|---|---|

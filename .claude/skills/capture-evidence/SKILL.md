@@ -3,8 +3,7 @@ name: capture-evidence
 description: >
   Check the team's evidence cards against their own notes (docs/01-research/notes/) and fill the
   quotes, counts and open questions in docs/01-research/evidence-card.md. Never invents quotes, numbers, personas or codes. Use when
-  the user types /capture-evidence or says "summarize our interviews", "make the evidence card",
-  "สรุปผลสัมภาษณ์", "ทำการ์ดหลักฐาน".
+  the user types /capture-evidence or says "summarize our interviews", "make the evidence card".
 ---
 
 # Capture evidence (Empathize)

@@ -1,6 +1,6 @@
 # Accessibility and ethics report (Week 10)
 
-เขียนสิ่งที่ทดสอบและสิ่งที่พบ / Write what you tested and what you found, not "our app is accessible".
+Write what you tested and what you found, not "our app is accessible".
 
 - Prototype and date:
 - Tested by:

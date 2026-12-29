@@ -4,7 +4,7 @@ description: >
   Check that DESIGN.md (identity, tokens with reasons, constraints) and the content files are
   complete before any screen is generated; compute contrast and write the CSS block. Never
   chooses identity or tokens. Use when the user types /check-design or says "check our design
-  system", "are we ready to prototype", "make our CSS", "ตรวจ DESIGN.md".
+  system", "are we ready to prototype", "make our CSS".
 ---
 
 # Check DESIGN.md before prototyping
