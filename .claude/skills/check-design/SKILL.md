@@ -24,7 +24,7 @@ As in starter kit v1, no skill creates `DESIGN.md`: the visual identity is the t
    (font stacks: the team's font, then the generic `sans-serif` or `serif` only as a loading fallback),
    compute contrast for every text and background pair and fill the column. Any text pair under
    4.5:1: flag it and propose the nearest passing value of the same hue; the team decides.
-   Check that both fonts are known to include Thai (the list in `DESIGN.md`); if unsure, ask the team to test.
+   Check that both fonts include every character in the content files; if unsure, ask the team to test.
 4. Report the table and one of two results. **Ready**: every token has a value and a reason, the CSS
    block is written, all text pairs reach 4.5:1 and `--color-border` reaches 3:1, and tone words and
    platform are filled. **Not ready**: list what blocks. Empty mood board, never-say list, signature or

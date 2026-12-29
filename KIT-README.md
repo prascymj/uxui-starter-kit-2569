@@ -3,6 +3,18 @@
 **Use AI to design, without your design looking AI-made.**
 15031003 User Interface and User Experience Design, School of Applied Digital Technology, Mae Fah Luang University
 
+## This kit is a guideline
+
+Start from it, then **optimize it for your own project**. Your team decides what helps.
+
+- You may edit, rename, add, or remove any file, template, or skill, and change the rules in `CLAUDE.md`.
+- You may use other AI tools or work without AI.
+- When you make a big change, write one line about it in the decision log: what you changed and why.
+- If you move work to another place, put the link in `README.md` so that your team and your instructor can find it.
+
+Four things stay the same because they are course rules, not kit rules: use evidence from real people, never invent data,
+protect participants' privacy, and log how you use AI.
+
 ## Where it comes from
 
 This kit builds on the Intro2SE **AI-SDLC Starter Kit v1**: the Obsidian `docs/` vault, FR/NFR

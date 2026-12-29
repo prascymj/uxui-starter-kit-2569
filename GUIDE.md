@@ -2,6 +2,8 @@
 
 Read once before you start. Each step says what the AI does and what the team decides.
 
+**This is a guideline.** Change the steps, files, and skills to fit your project. See "This kit is a guideline" in [KIT-README.md](KIT-README.md).
+
 ---
 
 ## Why AI output looks alike
@@ -72,7 +74,7 @@ You get a MoSCoW feature list and user journeys with Mermaid diagrams. "Thinking
 
 This step decides how distinctive your work will be. Do it with the whole team.
 
-- **content/**: real text for every screen and every state, in the language of your users
+- **content/**: real text for every screen and every state, in words your users know
 - **DESIGN.md section 1**: three tone words with reasons, words you never say, a mood board from your own photos, a signature element
 - **DESIGN.md section 2**: every token with a value and a reason
 - **DESIGN.md section 3**: platform, WCAG 2.2 AA, 4 states, limits from your research

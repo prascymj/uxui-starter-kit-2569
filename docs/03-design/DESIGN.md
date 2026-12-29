@@ -38,14 +38,12 @@
 | `--color-success` | | | |
 | `--color-warning` | | | |
 | `--color-danger` | | | |
-| `--font-heading` | | must support Thai if any screen text is Thai | |
-| `--font-body` | | must support Thai if any screen text is Thai | |
+| `--font-heading` | | | |
+| `--font-body` | | | |
 | type scale | | | |
 | spacing scale | | | |
 | `--radius` | | | |
 | `--shadow` | | or "none" with a reason | |
-
-Thai fonts to consider: Noto Sans Thai, IBM Plex Sans Thai, Sarabun, Prompt, Kanit, Anuphan, Bai Jamjuree, Chakra Petch.
 
 ```css
 :root {
@@ -56,7 +54,6 @@ Thai fonts to consider: Noto Sans Thai, IBM Plex Sans Thai, Sarabun, Prompt, Kan
 ## 3. Constraints and accessibility
 
 - Platform and screen size (e.g. mobile 390 x 844), because:
-- Interface language:
 - WCAG 2.2 AA: contrast 4.5:1, focus, labels, tap 44 x 44 px, text 16 px, colour not the only signal
 - Every key screen: empty, loading, error, success
 - Limits from research:

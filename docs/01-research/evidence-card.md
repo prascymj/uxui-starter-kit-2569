@@ -16,7 +16,7 @@ Codes: `P` = participant, `O` = observation, `D` = document, `A` = audit of an e
 
 ## Direct quotes (3 to 5)
 
-| Code | Quote (exact, original language) | Context |
+| Code | Quote (exact words) | Context |
 |---|---|---|
 | P1 | | |
 
